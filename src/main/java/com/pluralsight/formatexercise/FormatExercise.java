@@ -5,11 +5,11 @@ public class FormatExercise {
         String name = "Alice";
         int age = 25;
         double gpa = 3.6789;
-        // Step 1:
+        // Step 1-4:
         String name1 = String.format("Name: Alice", name);
-        String name2 = String.format("Age: 25 ", age);
+        String name2 = String.format("Age: %d ", age);
         String name3 = String.format("GPA: %.2f", gpa);
-        String name4 = String.format("Name: %s", "Age: %d", "GPA: %.2f",name, age, gpa);
+        String name4 = String.format("Name: %s", "Age: %d", "GPA: %.2f", name, age, gpa);
 
 
 
